@@ -194,3 +194,23 @@
 </table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C9FF,100:92FE9D&height=3" width="100%" />
+
+<!-- ============================================================ -->
+<!--                       GITHUB  STATS                          -->
+<!-- ============================================================ -->
+
+## GitHub Stats
+
+<div align="center">
+
+<table>
+<tr><td align="center">
+
+<a href="https://git.io/streak-stats">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=ManasSahu-001&hide_border=true&background=0D1117&stroke=00C9FF&ring=00C9FF&fire=92FE9D&currStreakLabel=92FE9D&sideNums=00C9FF&sideLabels=92FE9D&dates=c9d1d9&currStreakNum=ffffff" alt="GitHub Streak" />
+</a>
+
+</td></tr>
+</table>
+
+</div>

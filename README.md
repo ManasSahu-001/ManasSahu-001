@@ -147,3 +147,50 @@
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C9FF,100:92FE9D&height=3" width="100%" />
+
+<!-- ============================================================ -->
+<!--                      PINNED PROJECTS                         -->
+<!-- ============================================================ -->
+
+## Pinned Projects
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ManasSahu-001/CodeBrain"><b>CodeBrain</b></a>
+      <br/>
+      <sub>AI-powered code intelligence and repository analysis platform</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/GenAI-00C9FF?style=flat-square&logoColor=black" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ManasSahu-001/RAG_BASED_KNOWLEDGE_ENGINE-"><b>RAG_BASED_KNOWLEDGE_ENGINE-</b></a>
+      <br/>
+      <sub>Retrieval-Augmented Generation knowledge engine &amp; semantic retrieval pipeline</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/RAG-92FE9D?style=flat-square&logoColor=black" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ManasSahu-001/test-remote-mcp-server"><b>test-remote-mcp-server</b></a>
+      <br/>
+      <sub>Remote Model Context Protocol (MCP) server for agentic tool integration</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ManasSahu-001/orbital-guardian"><b>orbital-guardian</b></a>
+      <br/>
+      <sub>Orbital Guardian &mdash; Cesium satellite conjunction visualization &amp; analysis</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/Space_Tech-00C9FF?style=flat-square&logoColor=black" />
+    </td>
+  </tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C9FF,100:92FE9D&height=3" width="100%" />

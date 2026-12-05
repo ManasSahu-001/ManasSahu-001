@@ -214,3 +214,33 @@
 </table>
 
 </div>
+
+<br/>
+
+<div align="center">
+
+<table>
+<tr><td align="center">
+
+<img src="./profile-3d-contrib/profile-night-green.svg" alt="3D contribution chart" />
+
+</td></tr>
+</table>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<table>
+<tr><td align="center">
+
+<img src="https://raw.githubusercontent.com/ManasSahu-001/ManasSahu-001/output/github-contribution-grid-snake-dark.svg" alt="contribution animation" />
+
+</td></tr>
+</table>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C9FF,100:92FE9D&height=3" width="100%" />

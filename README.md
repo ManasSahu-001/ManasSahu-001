@@ -84,3 +84,14 @@
   <img height="35" src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white" />
   <img height="35" src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
 </p>
+
+#### GenAI &amp; Agentic AI
+
+<p align="left">
+  <img height="35" src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img height="35" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" />
+  <img height="35" src="https://img.shields.io/badge/RAG-00C9FF?style=for-the-badge&logoColor=black" />
+  <img height="35" src="https://img.shields.io/badge/Vector_DB-1A1A1A?style=for-the-badge&logoColor=92FE9D" />
+  <img height="35" src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" />
+  <img height="35" src="https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+</p>

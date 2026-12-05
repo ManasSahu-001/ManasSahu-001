@@ -111,3 +111,14 @@
   <img height="35" src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" />
   <img height="35" src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logoColor=white" />
 </p>
+
+#### AI Security &amp; Governance
+
+<p align="left">
+  <img height="35" src="https://img.shields.io/badge/OpenFGA-0D1117?style=for-the-badge&logoColor=00C9FF" />
+  <img height="35" src="https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white" />
+  <img height="35" src="https://img.shields.io/badge/SPIFFE_%2F_SPIRE-00C9FF?style=for-the-badge&logoColor=black" />
+  <img height="35" src="https://img.shields.io/badge/OPA-7D9199?style=for-the-badge&logoColor=white" />
+  <img height="35" src="https://img.shields.io/badge/Envoy_Proxy-AC6199?style=for-the-badge&logo=envoyproxy&logoColor=white" />
+  <img height="35" src="https://img.shields.io/badge/Guardrails-92FE9D?style=for-the-badge&logoColor=black" />
+</p>

@@ -35,3 +35,18 @@
 </table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C9FF,100:92FE9D&height=3" width="100%" />
+
+<!-- ============================================================ -->
+<!--                       SKILLS & TOOLS                         -->
+<!-- ============================================================ -->
+
+## Skills &amp; Tools
+
+#### Programming &amp; Scripting
+
+<p align="left">
+  <img height="35" src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img height="35" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img height="35" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img height="35" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>

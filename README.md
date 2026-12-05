@@ -244,3 +244,28 @@
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C9FF,100:92FE9D&height=3" width="100%" />
+
+<!-- ============================================================ -->
+<!--                          CONNECT                             -->
+<!-- ============================================================ -->
+
+## Let's Connect
+
+<div align="center">
+
+  <a href="https://www.linkedin.com/in/manas-sahu-635007350/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:sahumanassssss@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+
+</div>
+
+<br/>
+
+<div align="center">
+  <i>Build. Secure. Govern. Repeat.</i>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C9FF,100:92FE9D&height=3" width="100%" />

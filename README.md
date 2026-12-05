@@ -26,7 +26,12 @@
   <ul>
     <li><b>ML / DL, GenAI &amp; Agentic AI</b> builder working with <b>LangChain, LangGraph, RAG, MCP &amp; Google ADK</b></li>
     <li><b>Technical Member</b> at <b>APS</b> and <b>AI Club, NIT Rourkela</b></li>
+    <li>Exploring <b>AI Security &amp; Governance</b> (<b>OpenFGA, Keycloak, SPIFFE/SPIRE, OPA, Envoy Proxy &amp; Guardrails</b>)</li>
+    <li>Building full-stack AI applications with <b>FastAPI, Node.js, PostgreSQL &amp; Vector DBs</b></li>
+    <li><b>Competitive Programmer</b> &mdash; <b>Codeforces Pupil</b> | <b>CodeChef 2&#9733;</b> | <b>500+ DSA Questions</b></li>
   </ul>
 </td>
 </tr>
 </table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C9FF,100:92FE9D&height=3" width="100%" />

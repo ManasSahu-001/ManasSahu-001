@@ -9,3 +9,24 @@
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C9FF,100:92FE9D&height=3" width="100%" />
+
+<!-- ============================================================ -->
+<!--                        ABOUT  ME                             -->
+<!-- ============================================================ -->
+
+## About Me
+
+<table>
+<tr>
+<td width="42%" align="center">
+  <img src="./coding.gif" width="380" height="240" alt="coding setup" />
+</td>
+<td width="58%" valign="top">
+  <p>I'm <b>Manas</b> &mdash; building <b>intelligent, agentic &amp; secure AI systems</b>.</p>
+  <ul>
+    <li><b>ML / DL, GenAI &amp; Agentic AI</b> builder working with <b>LangChain, LangGraph, RAG, MCP &amp; Google ADK</b></li>
+    <li><b>Technical Member</b> at <b>APS</b> and <b>AI Club, NIT Rourkela</b></li>
+  </ul>
+</td>
+</tr>
+</table>
